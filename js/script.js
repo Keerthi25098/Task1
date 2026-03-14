@@ -4,11 +4,11 @@
 
 // If no user exists, create default user
 if(!localStorage.getItem("profileEmail")){
-    localStorage.setItem("profileEmail", "parthi@info.com");
+    localStorage.setItem("profileEmail", "keerthikeerthi32155@gmail.com");
 }
 
 if(!localStorage.getItem("password")){
-    localStorage.setItem("password", "parthi@123");
+    localStorage.setItem("password", "1234");
 }
 
 
