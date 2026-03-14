@@ -1,0 +1,404 @@
+#sidebar{
+    min-height: 100vh;
+}
+/* SIDEBAR */
+#sidebar {
+    min-height: 100vh; /* full height */
+    padding: 20px 15px;
+    background-color: #12479b; /* nice deep blue */
+}
+
+/* Logo area */
+#sidebar .logo-area {
+    text-align: center;
+    margin-bottom: 30px;
+}
+#sidebar .logo-area h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+}
+#sidebar .logo-area p {
+    margin: 0;
+    font-size: 12px;
+    color: #e0e0e0;
+}
+
+/* Sidebar nav links */
+#sidebar .nav-link {
+    padding: 10px 12px;
+    font-size: 14px;
+    color: white;
+    border-radius: 6px;
+    margin-bottom: 4px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Hover and active states */
+#sidebar .nav-link:hover,
+#sidebar .nav-link.active {
+    background-color: white;
+    text-decoration: none;
+}
+
+/* Icon and text inside link */
+#sidebar .nav-link span:first-child {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* space between icon and text */
+}
+
+/* Arrow on the right */
+#sidebar .arrow {
+    font-size: 12px;
+    color: #faf8f8;
+}
+
+/* Optional: collapse small screens */
+@media(max-width:768px){
+    #sidebar {
+        display: none;
+    }
+}
+/* GLOBAL */
+.logo-area h2 {
+    margin: 0;
+    font-size: 20px;
+  }
+  .navbar {
+    padding: 0.4rem 1rem;  /* adjust vertical padding */
+    height: 56px;          /* standard navbar height */
+}
+  .logo-area p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.8;
+  }
+  
+  .nav-link {
+    border-radius: 10px;
+    margin: 4px 0;
+    transition: 0.3s;
+  }
+  
+  .nav-link:hover,
+  .nav-link.active {
+    background: white;
+    color: #12479b !important;
+  }
+  
+  .icon {
+    margin-right: 10px;
+    font-size: 18px;
+  }
+  
+  .arrow {
+    font-size: 12px;
+  }
+/* MAIN container */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar icons */
+.nav-circle {
+  width: 38px;
+  height: 38px;
+  background: #1e56b8;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+}
+
+/* Notification dot */
+.nav-circle .dot {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  background: red;
+  border-radius: 50%;
+}
+.navbar .container-fluid {
+    display: flex;
+    align-items: center;   /* vertically centers everything */
+    justify-content: space-between;
+}
+.input-group .form-control,
+.input-group .input-group-text {
+    height: 36px; /* match navbar height minus padding */
+    font-size: 14px;
+    padding: 0 12px;
+    border-radius: 18px; /* optional: fully rounded */
+}
+.input-group .input-group-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.left-container {
+    flex: 1 1 65%;
+    min-width: 400px;
+    background: #fff;
+    padding:30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    height: 320px;
+    margin-top: 60px;
+}
+
+
+.top-buttons {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 15px;
+    width: 250px;
+    font-size: 12px;
+}
+
+.top-buttons button {
+    flex: 1;
+    padding: 10px 0;
+    border: none;
+    border-radius: 20px;
+    background: #e5e7eb;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.top-buttons button.active {
+    background: #1e40af;
+    color: white;
+}
+
+/* HIDE/SHOW FORMS */
+.form {
+    display: none;
+}
+
+.form.active {
+    display: block;
+}
+
+/* FLEX ROW FOR NAME & PHONE */
+.input-row {
+    display: flex;
+    gap: 20px;       /* space between inputs */
+    flex-wrap: wrap; /* stack on smaller screens */
+}
+
+.input-row .input-group {
+    flex: 1 1 200px; /* flexible width with min 200px */
+    display: flex;
+    flex-direction: column;
+}
+
+/* INDIVIDUAL INPUT GROUPS */
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* INPUT STYLING */
+.input-group input {
+    width: 100%; /* fill parent flex column */
+    padding: 10px 36px 10px 12px; /* padding right reserved for eye icon if needed */
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* PASSWORD WRAPPER FOR EYE ICON */
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper .eye-toggle {
+    position: absolute;
+    right: 12px; /* inside input padding */
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    width: 20px;
+    margin-bottom: 10px;
+}
+
+/* SPACING FOR SINGLE INPUTS BELOW ROW */
+.form .input-group:not(.input-row .input-group) {
+    margin-top: 15px;
+}
+
+/* BOTTOM BUTTONS */
+.bottom-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+/* CANCEL BUTTON - subtle */
+.cancel {
+    background: #f3f4f6;
+    color: #374151;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.cancel:hover {
+    background: #e5e7eb;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* SAVE BUTTON - prominent */
+.save {
+    background: linear-gradient(135deg, #1e40af, #2563eb);
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+.save:hover {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+}
+.required{
+    color: red;
+}
+
+/* EYE ICON CLASS (if used separately) */
+.eye {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    width: 20px;
+    margin-bottom: 15px;
+   
+}/* RIGHT PROFILE CONTAINER */
+.right-container{
+    width: 260px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    height: 250px;
+    margin-top: 60px;
+    margin-right: 15px;
+    height: 320px;
+  
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+    width: 100%;
+    max-width: 150px;   /* maximum size */
+    aspect-ratio: 1/1;  /* forces height = width */
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #1e40af;
+    margin-bottom: 20px;
+}
+
+
+/* CHANGE IMAGE BUTTON */
+.change-img{
+    width: 100%;
+    padding: 12px;
+    background: #1e40af;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+/* BUTTON HOVER EFFECT */
+.change-img:hover{
+    background: #17337a;
+    transform: translateY(-2px);
+}
+.toast{
+    position: fixed;
+    top: 70px;
+    right: 30px;
+    background: white;
+    border-radius: 10px;
+    display: none;
+    align-items: center;
+    width: 380px;
+    height: 60px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    overflow: hidden;
+    z-index: 2000;
+}
+
+.toast-left{
+    background: #16a34a;
+    width: 80px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.check{
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.toast-content{
+    padding: 14px;
+}
+
+.toast-content h3{
+    margin: 0;
+    font-size: 14px;
+}
+
+.toast-content p{
+    margin-top: 6px;
+    font-size: 10px;
+    color: #555;
+}
+/* Responsive */
+@media(max-width: 900px) {
+    .profile-main {
+        flex-direction: column;
+    }
+    .right-container {
+        margin-top: 20px;
+        max-width: 100%;
+    }
+}

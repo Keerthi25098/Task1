@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Annapoorna Dashboard</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="/css/dashboard.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+    <div class="container-fluid g-0">
+  <div class="row g-0">
+
+    <!-- Sidebar -->
+    <nav class="col-12 col-md-3 col-lg-2 bg-primary text-white p-3 d-none d-md-block" id="sidebar">
+      <div class="logo-area mb-3">
+        <h2>ANNAPOORNA</h2>
+        <p>Cattle Feeds</p>
+      </div>
+
+      <ul class="nav flex-column">
+        <li class="nav-item"><a class="nav-link active text-white d-flex justify-content-between align-items-center" href="#"><span>🏠 Dashboard</span></a></li>
+        <li class="nav-item"><a class="nav-link text-white d-flex justify-content-between align-items-center" href="#"><span>📦 Product Management</span><span class="arrow">⌄</span></a></li>
+        <li class="nav-item"><a class="nav-link text-white d-flex justify-content-between align-items-center" href="#"><span>🛒 Orders</span><span class="arrow">⌄</span></a></li>
+        <li class="nav-item"><a class="nav-link text-white d-flex justify-content-between align-items-center" href="#"><span>🛠 Other Services</span><span class="arrow">⌄</span></a></li>
+        <li class="nav-item"><a class="nav-link text-white d-flex justify-content-between align-items-center" href="#"><span>👥 Customers</span></a></li>
+        <li class="nav-item"><a class="nav-link text-white d-flex justify-content-between align-items-center" href="#"><span>👤 User Management</span><span class="arrow">⌄</span></a></li>
+        <li class="nav-item"><a class="nav-link text-white d-flex justify-content-between align-items-center" href="#"><span>📋 Masters</span><span class="arrow">⌄</span></a></li>
+        <li class="nav-item"><a class="nav-link text-white d-flex justify-content-between align-items-center" href="#"><span>📝 Blogs</span><span class="arrow">⌄</span></a></li>
+        <li class="nav-item"><a class="nav-link text-white d-flex justify-content-between align-items-center" href="#"><span>📊 Reports & Analytics</span></a></li>
+        <li class="nav-item"><a class="nav-link text-white d-flex justify-content-between align-items-center" href="#"><span>📄 Pages</span><span class="arrow">⌄</span></a></li>
+        <li class="nav-item"><a class="nav-link text-white d-flex justify-content-between align-items-center" href="#"><span>⚙ Settings</span><span class="arrow">⌄</span></a></li>
+      </ul>
+    </nav>
+
+   
+    <main class="col-12 col-md-9 col-lg-10 p-0 d-flex flex-column">
+
+      <!-- NAVBAR -->
+      <nav class="navbar navbar-expand-md navbar-dark bg-primary sticky-top w-100 m-0">
+        <div class="container-fluid p-2">
+
+            <div class="d-flex align-items-center">
+                <!-- Sidebar toggle for mobile -->
+                <button class="btn btn-primary d-md-none me-2" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMobile">
+                  ☰
+                </button>
+              
+                <!-- Menu near Welcome (Desktop only) -->
+                <a href="#" class="text-white d-none d-md-block me-3 menu-item" style="text-decoration: none;">☰</a>
+              
+                <!-- Welcome text -->
+                <h5 class="mb-0 text-white">Welcome Parthiban!</h5>
+              </div>
+
+          
+          <div class="d-flex align-items-center gap-2 ms-auto">
+
+            <!-- Search box -->
+            <div class="input-group d-none d-md-flex">
+              <input type="text" class="form-control bg-secondary text-white border-0" placeholder="Search">
+              <span class="input-group-text bg-secondary border-0 text-white">🔍</span>
+            </div>
+
+           
+            <div class="d-flex d-md-none">
+              <button class="btn btn-secondary text-white">🔍</button>
+            </div>
+
+            <!-- Notification and profile icons -->
+            <div class="d-flex align-items-center gap-2">
+              <div class="nav-circle position-relative">
+                🔔
+                <span class="dot"></span>
+              </div>
+              <div class="nav-circle" id="profileIcon">👤</div>
+            </div>
+
+          </div>
+        </div>
+      </nav>
+
+      <!-- Mobile Sidebar Collapse -->
+      <div class="collapse d-md-none" id="sidebarMobile">
+        <nav class="bg-primary text-white p-3 mb-0">
+          <ul class="nav flex-column">
+            <li class="nav-item"><a class="nav-link active text-white" href="#">🏠 Dashboard</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">📦 Product Management</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">🛒 Orders</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">🛠 Other Services</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">👥 Customers</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">👤 User Management</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">📋 Masters</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">📝 Blogs</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">📊 Reports & Analytics</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">📄 Pages</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">⚙ Settings</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="container py-3">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-3">
+      
+          <!-- Card 1 -->
+          <div class="col">
+            <div class="card d-flex flex-row align-items-center p-3 shadow-sm">
+              <div class="card-left me-3">
+                <h5 class="mb-1 fw-bold text-truncate fs-6" style="white-space: nowrap;">Total Income</h5> 
+                <p class="mb-0">₹84,587.30</p>
+              </div>
+              <div class="card-icon d-flex align-items-center justify-content-center rounded bg-light shadow-sm" 
+                   style="width:50px; height:50px; font-size:22px;">
+                💰
+              </div>
+            </div>
+          </div>
+      
+          <!-- Card 2 -->
+          <div class="col">
+            <div class="card d-flex flex-row align-items-center p-3 shadow-sm">
+              <div class="card-left me-3">
+                <h5 class="mb-1 fw-bold text-truncate fs-6" style="white-space: nowrap;">Total Orders</h5>
+                <p class="mb-0">1000</p>
+              </div>
+              <div class="card-icon d-flex align-items-center justify-content-center rounded bg-light shadow-sm" 
+                   style="width:50px; height:50px; font-size:22px;">
+                📦
+              </div>
+            </div>
+          </div>
+      
+          <!-- Card 3 -->
+          <div class="col">
+            <div class="card d-flex flex-row align-items-center p-3 shadow-sm">
+              <div class="card-left me-3">
+                <h5 class="mb-1 fw-bold text-truncate fs-6" style="white-space: nowrap;">Pending Orders</h5>
+                <p class="mb-0">1000</p>
+              </div>
+              <div class="card-icon d-flex align-items-center justify-content-center rounded bg-light shadow-sm" 
+                   style="width:50px; height:50px; font-size:22px;">
+                ⏳
+              </div>
+            </div>
+          </div>
+      
+          <!-- Card 4 -->
+          <div class="col">
+            <div class="card d-flex flex-row align-items-center p-3 shadow-sm">
+              <div class="card-left me-3">
+                <h5 class="mb-1 fw-bold text-truncate fs-6" style="white-space: nowrap;">Total Orders</h5>
+                <p class="mb-0">1000</p>
+              </div>
+              <div class="card-icon d-flex align-items-center justify-content-center rounded bg-light shadow-sm" 
+                   style="width:50px; height:50px; font-size:22px;">
+                👥
+              </div>
+            </div>
+          </div>
+      
+          <!-- Card 5 -->
+          <div class="col">
+            <div class="card d-flex flex-row align-items-center p-3 shadow-sm">
+              <div class="card-left me-3">
+                <h5 class="mb-1 fw-bold text-truncate fs-6" style="white-space: nowrap;">Total Products</h5>
+                <p class="mb-0">1000</p>
+              </div>
+              <div class="card-icon d-flex align-items-center justify-content-center rounded bg-light shadow-sm" 
+                   style="width:50px; height:50px; font-size:22px;">
+                🛒
+              </div>
+            </div>
+          </div>
+      
+        </div>
+      </div>
+      
+     <div class="charts">
+
+        <!-- SALES OVERVIEW -->
+        
+        <div class="chart-box sales-box">
+        
+           <div class="chart-header">
+        
+               <h3>Sales Overview</h3>
+        
+               <div class="chart-tabs">
+                 <span class="tab">Weekly</span>
+                 <span class="tab active">Monthly</span>
+                 <span class="tab">Yearly</span>
+              </div>
+        
+          </div>
+        
+           <canvas id="salesChart"></canvas>
+        
+        </div>
+        
+        
+        <div class="order-box">
+            <div class="chart-header">
+                <h3>Order Summary</h3>
+                <select class="chart-select">
+                    <option>Daily</option>
+                    <option>Week</option>
+                    <option>Monthly</option>
+                </select>
+            </div>
+            <canvas id="orderChart"></canvas>
+            <div class="order-legend">
+                <div><span class="dot orange"></span> Pending</div>
+                <div><span class="dot green"></span> Completed</div>
+                <div><span class="dot blue"></span> In Progress</div>
+                <div><span class="dot yellow"></span> Out for Delivery</div>
+            </div>
+           </div>
+        
+          
+          <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+          <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+     </div>
+     
+        <div class="container py-3">
+            <div style="height: 50px;"></div>
+            <div class="row g-3">
+          
+              <!-- 1️⃣ TOTAL ORDERS -->
+              <div class="col-12 col-lg-6 d-flex">
+                <div class="table-box flex-fill">
+                  <div class="table-header">
+                    <h3>Total Orders</h3>
+                    <a href="#">View All</a>
+                  </div>
+                  <div class="table-responsive">
+                    <table class="table table-borderless mb-0">
+                      <thead>
+                        <tr>
+                          <th>Order ID</th>
+                          <th>Quantity</th>
+                          <th>Amount</th>
+                          <th>Order Status</th>
+                          <th>Action</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>#09866233</td>
+                          <td>03</td>
+                          <td>$1000</td>
+                          <td><span class="status order">Order Placed</span></td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td>#09866234</td>
+                          <td>02</td>
+                          <td>$900</td>
+                          <td><span class="status order">Order Placed</span></td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td>#09866235</td>
+                          <td>05</td>
+                          <td>$1500</td>
+                          <td><span class="status order">Order Placed</span></td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td>#09866236</td>
+                          <td>04</td>
+                          <td>$1200</td>
+                          <td><span class="status order">Order Placed</span></td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td>#09866237</td>
+                          <td>01</td>
+                          <td>$500</td>
+                          <td><span class="status order">Order Placed</span></td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                            <td>#09866237</td>
+                            <td>01</td>
+                            <td>$500</td>
+                            <td><span class="status order">Order Placed</span></td>
+                            <td class="action-icon">👁</td>
+                          </tr>
+                        
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+          
+              <!-- 2️⃣ LOW STOCK PRODUCTS -->
+              <div class="col-12 col-lg-6 d-flex">
+                <div class="table-box flex-fill">
+                  <div class="table-header">
+                    <h3>Low Stock Products</h3>
+                    <a href="#">View All</a>
+                  </div>
+                  <div class="table-responsive">
+                    <table class="table table-borderless mb-0">
+                      <thead>
+                        <tr>
+                          <th>Products</th>
+                          <th>Price</th>
+                          <th>Stock</th>
+                          <th>Earnings</th>
+                          <th>Action</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td class="product"><img src="/images/cattle-food.jpg" alt="Cattle Feed">Cattle Feed</td>
+                          <td>$200</td>
+                          <td>05 Left</td>
+                          <td>₹1000</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td class="product"><img src="/images/cattle-food.jpg" alt="Milk Booster">Milk Booster</td>
+                          <td>$180</td>
+                          <td>04 Left</td>
+                          <td>₹900</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td class="product"><img src="/images/cattle-food.jpg" alt="Vitamin Mix">Vitamin Mix</td>
+                          <td>$220</td>
+                          <td>03 Left</td>
+                          <td>₹850</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td class="product"><img src="/cloudi5-task/images/cattle-food.jpg" alt="Protein Feed">Protein Feed</td>
+                          <td>$210</td>
+                          <td>02 Left</td>
+                          <td>₹780</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td class="product"><img src="/images/cattle-food.jpg" alt="Energy Feed">Energy Feed</td>
+                          <td>$240</td>
+                          <td>01 Left</td>
+                          <td>₹650</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+          
+              <!-- 3️⃣ TOP SELLING PRODUCTS -->
+              <div class="col-12 col-lg-6 d-flex">
+                <div class="table-box flex-fill">
+                  <div class="table-header">
+                    <h3>Top Selling Products</h3>
+                    <a href="#">View All</a>
+                  </div>
+                  <div class="table-responsive">
+                    <table class="table table-borderless mb-0">
+                      <thead>
+                        <tr>
+                          <th>Products</th>
+                          <th>Price</th>
+                          <th>Category</th>
+                          <th>Earnings</th>
+                          <th>Action</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td class="product"><img src="/images/cattle-food.jpg" alt="Cattle Feed">CattleFeed</td>
+                          <td>$200</td>
+                          <td>Feed</td>
+                          <td>₹5000</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td class="product"><img src="/images/cattle-food.jpg" alt="Milk Booster">Milk Booster</td>
+                          <td>$180</td>
+                          <td>Supplement</td>
+                          <td>₹4200</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td class="product"><img src="/images/cattle-food.jpg" alt="Vitamin Mix">Vitamin Mix</td>
+                          <td>$210</td>
+                          <td>Supplement</td>
+                          <td>₹3900</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td class="product"><img src="/images/cattle-food.jpg" alt="Protein Feed">Protein Feed</td>
+                          <td>$240</td>
+                          <td>Feed</td>
+                          <td>₹3500</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td class="product"><img src="/images/cattle-food.jpg" alt="Energy Feed">Energy Feed</td>
+                          <td>$230</td>
+                          <td>Feed</td>
+                          <td>₹3000</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                            <td class="product"><img src="/images/cattle-food.jpg" alt="Energy Feed">Energy Feed</td>
+                            <td>$230</td>
+                            <td>Feed</td>
+                            <td>₹3000</td>
+                            <td class="action-icon">👁</td>
+                          </tr>
+                          <tr>
+                            <td class="product"><img src="/images/cattle-food.jpg" alt="Energy Feed">Energy Feed</td>
+                            <td>$230</td>
+                            <td>Feed</td>
+                            <td>₹3000</td>
+                            <td class="action-icon">👁</td>
+                          </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+          
+              <!-- 4️⃣ TOP CUSTOMERS -->
+              <div class="col-12 col-lg-6 d-flex">
+                <div class="table-box flex-fill">
+                  <div class="table-header">
+                    <h3>Top Customers</h3>
+                    <a href="#">View All</a>
+                  </div>
+                  <div class="table-responsive">
+                    <table class="table table-borderless mb-0">
+                      <thead>
+                        <tr>
+                          <th>Name</th>
+                          <th>Phone Number</th>
+                          <th>Orders</th>
+                          <th>Revenue</th>
+                          <th>Action</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Parthiban<br><small>Coimbatore</small></td>
+                          <td>9876543210</td>
+                          <td>15</td>
+                          <td>₹4500</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td>Parthiban<br><small>Coimbatore</small></td>
+                          <td>9876543211</td>
+                          <td>12</td>
+                          <td>₹4200</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td>Parthiban<br><small>Coimbatore</small></td>
+                          <td>9876543212</td>
+                          <td>10</td>
+                          <td>₹3900</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td>Parthiban<br><small>Coimbatore</small></td>
+                          <td>9876543213</td>
+                          <td>09</td>
+                          <td>₹3600</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                        <tr>
+                          <td>Parthiban<br><small>Coimbatore</small></td>
+                          <td>9876543214</td>
+                          <td>08</td>
+                          <td>₹3200</td>
+                          <td class="action-icon">👁</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+          
+            </div>
+          </div>
+
+
+     </main>
+ 
+</div>
+
+ 
+<script src="/js/dashboard.js"></script>
+
+</body>
+</html>

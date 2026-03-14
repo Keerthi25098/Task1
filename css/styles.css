@@ -1,0 +1,288 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef2f7;
+}
+
+/* MAIN CONTAINER */
+.login-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT PANEL */
+.left-panel {
+    width: 60%;
+    background: url("/images/cattle.jpg") center/cover no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+/* BLUE OVERLAY */
+.left-panel::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 70, 180, 0.65);
+    backdrop-filter: blur(1px);
+    z-index: 1;
+}
+
+/* TEXT ON IMAGE */
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    z-index: 2;
+    padding: 20px;
+}
+.overlay h1 {
+    font-family: 'Onest', sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 130%;
+    margin: 0;
+}
+.overlay .line1,
+.overlay .line2 {
+    display: block;
+    white-space: nowrap;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    margin: 16px;
+    width: 42%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f7f9fc;
+}
+
+/* LOGIN CARD */
+.login-card {
+    background: white;
+    padding: 40px;
+    width: 430px;
+    height: 536px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* LOGO */
+.logo {
+    width: 230px;
+    height: 140px;
+    display: block;
+    margin: 0 auto 40px auto;
+}
+
+/* LOGIN TITLE */
+.login-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    height: 36px;
+}
+.login-word {
+    color: #154ea3;
+}
+
+/* FORM GROUP */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 100%;
+    margin-bottom: 15px;
+}
+.form-label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+.required {
+    color: red;
+    font-weight: bold;
+    margin-left: 3px;
+}
+.input-field {
+    height: 45px;
+    border-radius: 6px;
+    padding: 10px;
+    width: 100%;
+}
+.password-box {
+    position: relative;
+}
+.eye {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    width: 22px;
+    cursor: pointer;
+}
+
+/* OPTIONS */
+.options {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    margin-top: 5px;
+}
+.forgot {
+    text-decoration: none;
+    color: #154ea3;
+    margin-left: auto;
+}
+.forgot:hover {
+    text-decoration: underline;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    width: 100%;
+    height: 44px;
+    background: #154ea3;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.login-btn:hover {
+    background: #0d3d8a;
+}
+.arrow {
+    font-size: 18px;
+}
+
+/* TOAST CONTAINER */
+.toast-container {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* TOAST BOX */
+.toast {
+    display: flex;
+    align-items: center;
+    width: 300px;
+    min-height: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    font-family: Arial;
+    animation: slideIn 0.4s ease;
+}
+/* LEFT COLOR PANEL - Solid fill with no gaps */
+.toast-left {
+    width: 60px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    /* Add these for solid fill */
+    background-color: #1e40af; /* change to your desired color */
+           /* optional, for rounded corners */
+    margin: 0;                  /* remove any outer gap */
+    padding: 0;                 /* remove inner gap */
+    box-sizing: border-box;     /* ensures padding doesn't add extra space */
+}
+.toast-left::after {
+    content: "";
+    position: absolute;
+    right: -15px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-top: 15px solid transparent;
+    border-bottom: 15px solid transparent;
+}
+
+/* SUCCESS / ERROR COLORS */
+.success-bg {
+    background: #12a33b;
+}
+.success-bg::after {
+    border-left: 15px solid #12a33b;
+}
+.error-bg {
+    background: #e60000;
+}
+.error-bg::after {
+    border-left: 15px solid #e60000;
+}
+
+/* ICON */
+.toast-icon {
+    font-size: 28px;
+    color: white;
+}
+
+/* BODY TEXT */
+.toast-body {
+    padding: 1px 70px;
+    flex: 1;
+}
+.toast-body h4 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 5px 5px;
+}
+.toast-body p {
+    font-size: 14px;
+    color: #555;
+    margin: 0 0 0 5px;
+}
+
+/* ANIMATION */
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:768px){
+    .login-container{
+        flex-direction:column;
+    }
+    .left-panel{
+        width:100%;
+        height:40vh;
+    }
+    .right-panel{
+        width:100%;
+        height:60vh;
+    }
+    .login-card{
+        width:90%;
+    }
+}

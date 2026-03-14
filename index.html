@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Annapoorna Cattle Feeds Login</title>
+<link rel="stylesheet" href="/css/styles.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+        <div class="overlay">
+            <h1>
+                <span class="line1">Welcome To</span>
+                <span class="line2">Annapoorna Cattle Feeds</span>
+            </h1>
+        </div>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+        <div class="login-card">
+            <img src="images/logo.png" class="logo">
+            <h3 class="login-title">
+                <span class="login-word">Login</span> To Your Account
+            </h3>
+
+            <form id="loginForm">
+
+              
+                <div class="form-group">
+                    <label class="form-label">Email <span class="required">*</span></label>
+                    <input type="email" id="email" class="form-control input-field" placeholder="Enter your email">
+                </div>
+
+              
+                <div class="form-group">
+                    <label class="form-label">Password <span class="required">*</span></label>
+                    <div class="password-box">
+                        <input type="password" id="password" class="form-control input-field" placeholder="Enter your password">
+                        <img src="images/eye-close.png" id="toggleIcon" class="eye" onclick="togglePassword()">
+                    </div>
+                </div>
+
+          
+                <div class="options">
+                    <label class="remember"><input type="checkbox"> Remember Me</label>
+                    <a href="#" class="forgot">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="login-btn">Login <span class="arrow">➜</span></button>
+
+            </form>
+        </div>
+    </div>
+</div>
+
+
+<div class="toast-container">
+
+ 
+    <div id="successToast" class="toast success">
+        <div class="toast-left success-bg">
+            <span class="toast-icon">✔</span>
+        </div>
+        <div class="toast-body">
+            <h4>Login Successful</h4>
+            <p>You have successfully logged in.</p>
+        </div>
+    </div>
+
+
+    <div id="emptyToast" class="toast error">
+        <div class="toast-left error-bg">
+            <span class="toast-icon">✖</span>
+        </div>
+        <div class="toast-body">
+            <h4>Log In Empty</h4>
+            <p>Email and password cannot be empty</p>
+        </div>
+    </div>
+
+
+    <div id="invalidToast" class="toast error">
+        <div class="toast-left error-bg">
+            <span class="toast-icon">✖</span>
+        </div>
+        <div class="toast-body">
+            <h4>Login Failed</h4>
+            <p>The email or password is incorrect.</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="/js/script.js"></script>
+</body>
+</html>
